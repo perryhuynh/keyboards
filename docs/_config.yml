@@ -1,0 +1,5 @@
+title: Keyboards
+description: Documentation for keyboards I designed that ran a group buy.
+theme: minima
+exclude:
+  - src/assets/SUMMARY.md

@@ -47,11 +47,11 @@ The cutouts in the KHDD are specifically sized for [BCW 1-BG-56X87](https://smil
 
 ## Media
 
-![](../img/khdd_2.jpg)
+![](../src/assets/img/khdd_2.jpg)
 
-![](../img/khdd_1.jpg)
+![](../src/assets/img/khdd_1.jpg)
 
-![](../img/khdd_3.jpg)
+![](../src/assets/img/khdd_3.jpg)
 
 
 Photos by [@taehatypes](https://www.instagram.com/taehatypes/)
